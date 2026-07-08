@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0e8df; /* sand */
+    margin: 0;
+    color: #333;
+}
+
+/* Layout */
+.admin-container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: linear-gradient(180deg, #a85870, #c9748c);
+    color: white;
+    min-height: 100vh;
+    padding: 25px 20px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar h2 {
+     display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:22px;
+    font-weight:700;
+    color: white;
+    text-decoration:none;
+}
+.sidebar h2 em{
+    font-style:normal;
+    color:#1a1a1a;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateX(5px);
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    border: 1px solid #f4dde4; /* rose light */
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #a85870;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #f4dde4; /* light rose */
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+    color: #a85870;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* Buttons */
+.btn {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Edit Button */
+.btn-edit {
+    background: #a85870;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #8e465c;
+}
+
+/* Delete Button */
+.btn-delete {
+    background: #c9748c;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #a85870;
+}
+
+/* Primary Button (Add etc.) */
+.btn-primary {
+    background: #a85870;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: #8e465c;
+}
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+/* Input Fields (important for your form page) */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #a85870;
+    box-shadow: 0 0 5px rgba(168,88,112,0.3);
+}
